@@ -2,8 +2,6 @@
 
 **A Storyline-style spatial walkthrough of one woman's week, from the bedroom to the trail, coached by Deekron Krikorian of The InPowered Body.**
 
-▶ **Play the course:** https://amrin22.github.io/SHIFT-401/
-
 ![The house map: four places, four badges](docs/preview.jpg)
 
 ## The brief
