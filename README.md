@@ -2,7 +2,7 @@
 
 **A Storyline-style spatial walkthrough of one woman's week, from the bedroom to the trail, coached by Deekron Krikorian of The InPowered Body.**
 
-![The house map: four places, four badges](docs/preview.jpg)
+Live course https://tolulope-pedro.github.io/An-Inpowered-body-SHIFT/
 
 ## The brief
 Busy professionals over 40 already know "eat less, move more". They start strict on Monday and fall off by Wednesday. This course follows **Monica Reyes** (46, regional operations director, about 200 lb) through her real week. The learner makes her calls in the bedroom, kitchen, gym, office, hotel and on the trail, then leaves with a personal 30-day plan.
